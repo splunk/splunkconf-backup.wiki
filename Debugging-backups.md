@@ -17,3 +17,4 @@ in script(s) which will make all the debug_log entries log (warning this is very
 
 if the issue is related to copy to remote location, then take the command from debug log that write to destination, remove the batch option if applicable and run it manually from command line (as splunk user so you dont break permissions) . If that fail at that point, there is probably a permission issue outside the app.(check iam permissions for example in AWS)
 
+still stuck or found a issue / bug -> contact me via usergroup slack or maraman at splunk

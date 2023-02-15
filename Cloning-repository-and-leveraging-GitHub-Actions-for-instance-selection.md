@@ -10,10 +10,13 @@ browse to https://github.com/splunk/splunkconf-backup/terraform and https://gith
 * name the variable TOPOLOGY
 * write each instance name you wish to use (one per line)
 * save the variable
-* go to Actions menu on top then clic on TFTopolocyCI 
+* go to Actions menu on top then enable workflow actions
+* got to settings for this repo under Actions/General , scrolldown to workflow permissions and change choice to Read and Write permissions, ave
+* go back to actions 
+* clic on TFTopolocyCI 
 * clic on "Run Workflow"
 
-You should see under terraform durectory in your cloned repo, llst of instance-xxx.tf change to match your topology variablle
+You should see under terraform directory in your cloned repo, list of instance-xxx.tf change to match your topology variablle
 
 In case of issue, you may inspect actions logs from the Actions menu
 

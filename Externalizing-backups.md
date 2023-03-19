@@ -1,6 +1,7 @@
 # Remote Mounted FS
   Mount remote directory under filesystem via NFS
   Configure remote directory in splunkconf-backup.conf local version
+  see - [[Remote-Mounted-FS]]
 # Remote fetch 
   From remote host, scp to hosts to fetch backup and store them locally
 # Remote object Store (manual)

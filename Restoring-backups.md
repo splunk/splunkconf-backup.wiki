@@ -54,4 +54,4 @@ Order of restoration , especially when redeploying Splunk binary at same time is
  
 # Automatic restore
 
-just use the terraform provided, which will setup all the glue so restore can work (AWS/GCP context) 
+just use the terraform provided, which will setup all the glue so restore can work (AWS/GCP context) ( - [[Configure-Terraform-cloud-in-VCS-mode]])

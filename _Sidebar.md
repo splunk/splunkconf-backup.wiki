@@ -1,0 +1,18 @@
+
+- [[Home]]
+  - [[Splunkconf-backup-backups-and-recovery-design]]
+- Backups
+  - [[Local-backups]]
+  - [[Externalizing-backups]]
+  - [[Remote-Mounted-FS]]
+  - [[Backups-logs]]
+  - [[Debugging-backups]]
+  - ][[Know-issues]]
+- [[Restoring-backups]]
+  - [[Configure-Terraform-cloud-in-VCS-mode]]
+  - [[Cloning-repository-and-leveraging-GitHub-Actions-for-instance-selection]]
+  - [[Getting-credentials]]
+  - [[Resync-cloned-repository]]
+
+link to [repository](https://github.com/splunk/splunkconf-backup)
+link to [splunkbase app](https://splunkbase.splunk.com/app/5600)

@@ -14,6 +14,7 @@
   - [[Getting-credentials]]
   - Customizing
     - [[Network-Topology]]
+    - [[Instance-Types]]
   - [[Resync-cloned-repository]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)

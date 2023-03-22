@@ -7,11 +7,13 @@
   - [[Remote-Mounted-FS]]
   - [[Backups-logs]]
   - [[Debugging-backups]]
-  - ][[Know-issues]]
+  - [[Know-issues]]
 - [[Restoring-backups]]
   - [[Configure-Terraform-cloud-in-VCS-mode]]
   - [[Cloning-repository-and-leveraging-GitHub-Actions-for-instance-selection]]
   - [[Getting-credentials]]
+  - Customizing
+    - [[Network-Topology]]
   - [[Resync-cloned-repository]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)

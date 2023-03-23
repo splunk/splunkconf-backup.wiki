@@ -16,6 +16,7 @@
     - [[Network-Topology]]
     - [[Instance-Types]]
   - [[Resync-cloned-repository]]
+  - [[Debugging-recovery]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)
 link to [splunkbase app](https://splunkbase.splunk.com/app/5600)

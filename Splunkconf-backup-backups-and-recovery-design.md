@@ -27,3 +27,14 @@ When recovering in a env with API and managed services that can be leverated (su
 * ability to reuse backup from a different env by autoadapting configuration (useful to take backups from a prod env to a distinct test env simulate a upgrade with no manual change) 
 
 Note : objective is not to backup any indexed data , please leverage object storage functionalities (versioning, object lock,..)  or traditional backups if needed for this purpose
+
+
+## recovery principle
+
+the idea is to combine backups with cloud mechanisms to restore to the last recovery point and leverage DNS API so other components can still find the component(s) 
+
+![recovery cloud ASG principle](https://github.com/splunk/splunkconf-backup/blob/main/docs/recovery-cloud-asg-principle.png)
+
+![Single instance ASG example ASG events with DNS updates](https://github.com/splunk/splunkconf-backup/blob/main/docs/singleinstance-asg.png)
+
+![Multi instance ASG example ASG events with DNS updates](https://github.com/splunk/splunkconf-backup/blob/main/docs/multiinstance-asg.png)

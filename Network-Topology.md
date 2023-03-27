@@ -39,6 +39,10 @@ Please make sure network size in a single AZ is big enough (after reserved addre
 Contrary to a on prem setup where the firewall is between networks, the security is applied at host level in iaas env.
 As the security groups are using dynamic references, there is no downside to share on same network different instances that would have been traditionally segregated on prem. 
 
+# Using provided bastion
 
+In order to reach instances on private network, you may use the provided bastion instance type. For this please add bastion instance name to topology (see [[Cloning-repository-and-leveraging-GitHub-Actions-for-instance-selection]])
 
+# Using existing bastion 
 
+If you have a existing bastion (for example connected via transit gateway) and you wish to force admins to leverage it to connect to instance, you just have to add bastion ip(s)/network to admin_networks ACL in Terraform variables. 

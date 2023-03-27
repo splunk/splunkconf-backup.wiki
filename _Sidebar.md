@@ -15,6 +15,7 @@
   - Customizing
     - [[Network-Topology]]
     - [[Instance-Types]]
+    - [[Disconnected-mode]]
   - [[Resync-cloned-repository]]
   - [[Debugging-recovery]]
 

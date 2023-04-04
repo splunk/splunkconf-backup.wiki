@@ -3,6 +3,7 @@
   - [[Splunkconf-backup-backups-and-recovery-design]]
 - Backups
   - [[Local-backups]]
+  - [[Customizing-backup-settings]]
   - [[Externalizing-backups]]
   - [[Remote-Mounted-FS]]
   - [[Backups-logs]]

@@ -1,0 +1,44 @@
+# Making local customizations
+
+Please do not modify configuration file in default directory as it belong to the app and will be overwritten when upgrading
+Create local directory with _splunkconf-backup.conf_ file and only add lines that you want to change
+Your local changes will take over default configuration
+
+App can be distributed via Deployment Server as it is DS compatible. 
+
+Please note this is also possible to overwrite a setting by creating _splunkconf-backup.conf_ file in system/local directory but this is not considered a good practise in general
+
+# Format specificity
+
+As the configuration files are to be imported directly within backup scripts, they dont include a usual [settings] stanza as this would break shell script (or would require additional logic to parse file)
+Du to shell constraint do NOT add spaces around =
+ie use key=value
+
+# Settings
+
+the following settings are configurable 
+
+| setting | default | possible values |
+| ------------- | ------------- | ------------- |
+| BACKUPTYPE |  1 | 1=targeted etc (highly recommended) 2= full etc (much bigger)|
+| LOCALTYPE |  1 | 1=date versioned backup (highly recommended for local backups) 2= only one with instance name in it 3=one one without instance name |
+| LOCALBACKUPDIR  |  ${SPLUNK_HOME}/var/backups |  splunk user should have read/write access to this directory|
+| DOREMOTEBACKUP | 1 | 0 = disabled , 1 = enabled if possible either by autodetecting configuration or because configured for|
+| REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS) for traditional backups, s3/gcs uri otherwise|
+| REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote nas via scp |
+| REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
+| BACKUP | 1 | 0=disabled  1=backup etc
+| BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |
+| BACKUPSTATE | 1 | 0=disabled 1=backup state |
+| BACKUPSCRIPTS | 1 | 0=disabled 1=backup scripts (will autodisabled if not used) |
+| MINFREESPACE | 6000000 | under this limit backup will not start (this limit should be over the splunk limit (5G by default) where Splunk goes in detention mode) This should not be reached if appropriate space has been provisionned for backups |
+| LOCALBACKUPRETENTIONDAYS | 20 | number of days after which we remove local backups (etc)|
+| LOCALBACKUPKVRETENTIONDAYS | 20 | same for kvstore/kvdump |
+| LOCALBACKUPSTATERETENTIONDAYS | 7 | same for state |
+| LOCALBACKUPSCRIPTSRETENTIONDAYS | 100 | same for scripts |
+| LOCALMAXSIZE | 7200000000 | This is 7.2G , please increase if you get space and depending on backup space |
+| REMOTEBACKUPRETENTIONDAYS | 180 | remote setting for etc purge (only for remote mounted backups)  |
+| REMOTEBACKUPKVRETENTIONDAYS | 60 | same for kvstore |  
+| REMOTEBACKUPSTATERETENTIONDAYS | 7 | same for state |
+| REMOTEBACKUPSCRIPTSRETENTIONDAYS | 200 | same for scripts |
+| REMOTEMAXSIZE | 100000000000 (100G) | purge remote on size |

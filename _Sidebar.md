@@ -17,7 +17,9 @@
     - [[Network-Topology]]
     - [[Instance-Types]]
     - [[Disconnected-mode]]
-  - [[Resync-cloned-repository]]
+  - [[ Updating-Upgrading ]]
+    - [[ Resync-cloned-repository ]]
+    - [[ Plan-and-Apply-Terraform-content ]]
   - [[Debugging-recovery]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)

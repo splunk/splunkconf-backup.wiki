@@ -17,6 +17,7 @@
     - [[Network-Topology]]
     - [[Instance-Types]]
     - [[Disconnected-mode]]
+    - [[ Tags-List ]]
   - [[ Updating-Upgrading ]]
     - [[ Resync-cloned-repository ]]
     - [[ Plan-and-Apply-Terraform-content ]]

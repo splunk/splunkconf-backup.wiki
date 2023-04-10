@@ -16,6 +16,12 @@ discard it as needed then run plan in the most recent one. You may add a comment
 Once the plan is completed, please make sure the proposed changes make sense (if the plan ask to destroy lots of asg, then you probably didnt read the above correctly !)
 If ok, add a comment and do a apply
 
+# Terraform cli
+
+Once you have updated terraform files, make sure you kept the sane instance-xxx.tf files in terraform directory as previously (see topology)
+Run terraform plan then terraform apply  
+Optionally you could run terraform apply in one step if you prefer and analyze results before confirming apply
+
 
 
 

@@ -1,6 +1,5 @@
 Welcome to the splunkconf-backup wiki!
 
-Note : _This wiki is not yet complete, there are more information in either [Splunkconf-backup details page](https://splunkbase.splunk.com/app/5600) on Splunkbase or in the various README pages in the git_
 
 ## Who is this app for
 

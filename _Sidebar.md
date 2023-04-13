@@ -22,6 +22,7 @@
     - [[ Resync-cloned-repository ]]
     - [[ Plan-and-Apply-Terraform-content ]]
     - [[ Upgrade ]]
+  - [[ Provisioning ]]
   - [[Debugging-recovery]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)

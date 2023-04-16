@@ -13,6 +13,8 @@ Instructions there document this path. There are multiple variations on this wit
 
 Run 
 `git clone https://github.com/splunk/splunkconf-backup.git`
+then cd into
+`cd splunkconf-backup`
 
 # Setup topology
 
@@ -43,11 +45,21 @@ create a file terraform.auto.tfvars in terraform directory
 
 configure variables (read wiki and all the variables-xxx.tf files to have a better idea of the posibilities)
 
+# Run validate
+
+`terraform validate`
+then correct any reported errors (for example, validation check in variables could report a issue or a typo would make syntax incorrect)
+
 # Run Plan
 
 `terraform plan`
 
 Analyze output , check for errors, correct variables if needed and relaunch until satisfied
+
+# import state
+
+if you already have existing content created outside terraform, you may import it at this point.
+Example can be importing existing networks or existing route53 zone
 
 # Run apply 
 

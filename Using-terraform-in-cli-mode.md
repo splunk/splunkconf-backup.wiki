@@ -17,6 +17,7 @@ Run
 # Setup topology
 
 This is corresponding to the configuration via [[ Cloning-repository-and-leveraging-GitHub-Actions-for-instance-selection ]] 
+
 Alternatively, you could clone in your local github and use the GitHub Actions topology method instead then clone from your copy to your local instance where you will run terraform
 
 `cd terraform;cp topology.txt topology-local.txt`
@@ -59,6 +60,7 @@ Check cloud console , you should see instances, instances template, security gro
 # Get credentials
 
 (see also [[ Getting-credentials ]] )
+
 Either go in AWS Secret Manager via console + get urls from terraform output
 (note if you enabled public ip , you may have 2 entries per host, please add -ext suffix to get public ip) (or look in route53 to see the names created)
 This is enough to connect via UI
@@ -77,7 +79,7 @@ you should have instances running with backup at this point but they probably st
 
 # Provisioning
 
-Read and action on the provisioning part (see [[ Provisioning ]] 
+Read and action on the provisioning part (see [[ Provisioning ]] )
 
 
 

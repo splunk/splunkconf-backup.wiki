@@ -10,7 +10,9 @@
   - [[Debugging-backups]]
   - [[Know-issues]]
 - [[Restoring-backups]]
-  - [[Configure-Terraform-cloud-in-VCS-mode]]
+  - Methods
+    - [[Configure-Terraform-cloud-in-VCS-mode]]
+    - [[ Using-terraform-in-cli-mode ]]
   - [[Cloning-repository-and-leveraging-GitHub-Actions-for-instance-selection]]
   - [[Getting-credentials]]
   - Customizing

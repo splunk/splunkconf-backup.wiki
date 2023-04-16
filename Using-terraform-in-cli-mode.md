@@ -48,7 +48,10 @@ configure variables (read wiki and all the variables-xxx.tf files to have a bett
 # Run validate
 
 `terraform validate`
+
 then correct any reported errors (for example, validation check in variables could report a issue or a typo would make syntax incorrect)
+
+When everything ok, you have received `Success! The configuration is valid.` message
 
 # Run Plan
 
@@ -56,14 +59,14 @@ then correct any reported errors (for example, validation check in variables cou
 
 Analyze output , check for errors, correct variables if needed and relaunch until satisfied
 
-# import state
+# Import state
 
 if you already have existing content created outside terraform, you may import it at this point.
 Example can be importing existing networks or existing route53 zone
 
 # Run apply 
 
-`terraform apply -auto-approve`
+Run either `terraform apply` then approve by typing `yes` or directly `terraform apply -auto-approve`
 
 Check results and outputs
 Check cloud console , you should see instances, instances template, security groups, ASG, S3 buckets ,IAM ...

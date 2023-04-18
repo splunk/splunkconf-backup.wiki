@@ -25,7 +25,8 @@
     - [[ Plan-and-Apply-Terraform-content ]]
     - [[ Upgrade ]]
   - [[ Provisioning ]]
-  - [[Debugging-recovery]]
+  - [[ Debugging-recovery ]]
+  - [[ Destroying-environment ]]
 
 link to [repository](https://github.com/splunk/splunkconf-backup)
 link to [splunkbase app](https://splunkbase.splunk.com/app/5600)

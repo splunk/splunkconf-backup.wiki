@@ -17,6 +17,7 @@
   - [[Getting-credentials]]
   - Customizing
     - [[Network-Topology]]
+    - [[Using-existing-network-VPC]]
     - [[Instance-Types]]
     - [[Disconnected-mode]]
     - [[ Tags-List ]]

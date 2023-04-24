@@ -20,6 +20,7 @@
     - [[Using-existing-network-VPC]]
     - [[Instance-Types]]
     - [[Disconnected-mode]]
+    - [[Adding-custom-tags-to-all-ressources]]
     - [[ Tags-List ]]
   - [[ Updating-Upgrading ]]
     - [[ Resync-cloned-repository ]]

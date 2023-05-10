@@ -18,6 +18,7 @@
   - Customizing
     - [[Network-Topology]]
     - [[Using-existing-network-VPC]]
+    - [[ OS-Image ]]
     - [[Instance-Types]]
     - [[Disconnected-mode]]
     - [[Adding-custom-tags-to-all-ressources]]

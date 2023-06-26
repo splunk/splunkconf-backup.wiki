@@ -16,8 +16,11 @@ You should follow usual Splunk upgrade recommendations from documentation as thi
 
 as root, run /usr/local/bin/splunkconf-upgrade-local-precheck.sh
 the script download and update all scripts.
-At the last step, it also update itself (the update is done last as update itself for a shell script can have unexpected behavior)
-As so, it is safer to launch the script a second time 
+## Versions previous to 20230622 (original version on host)
+  At the last step, it also update itself (the update is done last as update itself for a shell script can have unexpected behavior)
+  As so, it is safer to launch the script a second time 
+## Versions from 20230622
+  Script autoupdate itself by using a helper script so will always run the latest downloaded version (from bucket). it is no longer needed to relaunch it a second time (script is telling at the end "_updated version=xxxxx, no need to rerun it_" )
 
 # Upgrade
 

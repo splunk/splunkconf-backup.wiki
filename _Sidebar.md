@@ -6,6 +6,7 @@
   - [[Customizing-backup-settings]]
   - [[Externalizing-backups]]
   - [[Remote-Mounted-FS]]
+  - [[Rsync-over-SSH-for-DRP-purpose-between-2-Splunk-hosts]]
   - [[Backups-logs]]
   - [[Debugging-backups]]
   - [[Know-issues]]

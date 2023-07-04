@@ -24,7 +24,7 @@ the following settings are configurable
 | LOCALTYPE |  1 | 1=date versioned backup (highly recommended for local backups) 2= only one with instance name in it 3=one one without instance name |
 | LOCALBACKUPDIR  |  ${SPLUNK_HOME}/var/backups |  splunk user should have read/write access to this directory|
 | DOREMOTEBACKUP | 1 | 0 = disabled , 1 = enabled if possible either by autodetecting configuration or because configured for|
-| REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS) for traditional backups, s3/gcs uri otherwise|
+| REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS or for rcp mode) for traditional backups, s3/gcs uri otherwise|
 | REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote directory via scp, 4 = rsync over ssh for dr purpose between 2 splunk instances |
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
 | BACKUP | 1 | 0=disabled  1=backup etc
@@ -46,3 +46,5 @@ the following settings are configurable
 | RCPREMOTEUSER | splunk | target user for remote for rcp usage |
 | RSYNCHOST | notset | hostname of targethost (the other one) |
 | RSYNCREMOTEUSER | splunk | target user for rsync over ssh | 
+| RSYNCREMOTEDELETE | 2 | 0 = do nothing, 1 = remote delete via rsync , 2 = leverage remote splunkconf-backup-purge |
+| RSYNCDISABLEREMOTE | 1 | 0 = do nothing, 1 = ask remote splunk to stop (to avoid collision) |

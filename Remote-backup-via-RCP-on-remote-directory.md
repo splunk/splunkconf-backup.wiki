@@ -8,3 +8,5 @@ For this to be enable you may want to :
   - RCPREMOTEUSER if different from splunk user
 
 Please note splunkconf-backup will also manage purging remote files according to remote retention setting and max remote size
+
+You will also need splunkconf-backup v1.6 minimum for this feature

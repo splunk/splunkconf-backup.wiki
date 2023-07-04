@@ -43,3 +43,6 @@ the following settings are configurable
 | REMOTEBACKUPSCRIPTSRETENTIONDAYS | 200 | same for scripts |
 | REMOTEMAXSIZE | 100000000000 (100G) | purge remote on size |
 | RCPHOST | notset |hostname of target host to use for remote backups | 
+| RCPREMOTEUSER | splunk | target user for remote for rcp usage |
+| RSYNCHOST | notset | hostname of targethost (the other one) |
+| RSYNCREMOTEUSER | splunk | target user for rsync over ssh | 

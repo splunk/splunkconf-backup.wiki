@@ -25,7 +25,7 @@ the following settings are configurable
 | LOCALBACKUPDIR  |  ${SPLUNK_HOME}/var/backups |  splunk user should have read/write access to this directory|
 | DOREMOTEBACKUP | 1 | 0 = disabled , 1 = enabled if possible either by autodetecting configuration or because configured for|
 | REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS) for traditional backups, s3/gcs uri otherwise|
-| REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote nas via scp |
+| REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote directory via scp, 4 = rsync over ssh for dr purpose between 2 splunk instances |
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
 | BACKUP | 1 | 0=disabled  1=backup etc
 | BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |
@@ -42,3 +42,4 @@ the following settings are configurable
 | REMOTEBACKUPSTATERETENTIONDAYS | 7 | same for state |
 | REMOTEBACKUPSCRIPTSRETENTIONDAYS | 200 | same for scripts |
 | REMOTEMAXSIZE | 100000000000 (100G) | purge remote on size |
+| RCPHOST | notset |hostname of target host to use for remote backups | 

@@ -16,7 +16,7 @@ you may want to generate a newer key if supported by your ssh version, see https
 in the .ssh directory , copy the pub key to host2 and add it to .ssh/authorized_keys 
 On host2, either reuse the same key or repeat key creation
 
-# Addition network restriction
+# Additional network restriction
 For additional security, as this key is only used between these hosts, you may add a from restriction before the key in authorized_keys (pending your ssh server support it, which should be the case in general)
 see syntax examples at https://unix.stackexchange.com/questions/353044/how-to-restrict-an-ssh-key-to-certain-ip-addresses 
 

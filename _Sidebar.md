@@ -6,6 +6,7 @@
   - [[Customizing-backup-settings]]
   - [[Externalizing-backups]]
   - [[Remote-Mounted-FS]]
+  - [[Setting-up-ssh-keys-for-rsync-rcp-modes ]]
   - [[Remote-backup-via-RCP-on-remote-directory ]]
   - [[Rsync-over-SSH-for-DRP-purpose-between-2-Splunk-hosts]]
   - [[Backups-logs]]

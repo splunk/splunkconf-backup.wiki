@@ -26,3 +26,10 @@ In case you didnt react (ie choose) in time, the 2 instances will try to stop th
 # Difference between backup rsync and file rsync
 This feature rsync backup files but does NOT do a continuous rsync of files to remote host as doing things has lots of challenges which are already targeted by Splunk Search Head Cluster functionality. 
 For reference (see Splunk docs) , SHC need at least 3 nodes either in one site or in 3 sites to solve quorum/split brain issue in a automatic way. 
+
+# Testing mode
+
+you can use instance-hfab.tf instance template to simulate 2 hosts that are configured to do rsync over ssh 
+the terraform template will setup the 2 instances, open flows, setup ssh keys and deploy splunk on both nodes.
+You will have to configure Splunkconf-backup with the following settings : REMOTETECHNO=4 and SYNCHOST="the other host name from terraform output".
+Note this is just for testing purpose as this mode is mainly for on prem 2 DC use cases. (the S3 + ASG mode is the preferred one in AWS iaas mode which is the default)

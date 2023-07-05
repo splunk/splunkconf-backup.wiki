@@ -11,7 +11,7 @@ On the running instance, backups are rsynced to remote hosts backups directories
 - same flows opening 
 - external ability to switch over to the backup host (for exampel by updating DNS or by using a LB if applicable) 
 
-# Handover
+# Handover/Recovery
 In case of first host failure, you need to :
 - restore latest splunkconf-etc and state backups
 - copy/rename latest kvdump with the -toberestored extension (see wiki page)
@@ -21,11 +21,18 @@ In case of first host failure, you need to :
 In case you loose first node (for example by electrical power), you may have both nodes start at the same time , creating a conflict (as they are the same Splunk) 
 There is no technical way to solve this 100% , the only way to solve it is to take a human decision and stop the instance that is not supposed to be on. 
 In case you didnt react (ie choose) in time, the 2 instances will try to stop the other side, leading to unexpected situation
- 
+
+# Manual or automated switchover
+The simplest mode is to manually (or via script) switchover (decided by a human who has a view on operational situation)
+It is also possible to partially or completely automate the process by adding a layer at Linux level that will : 
+* Make sure only one splunk instance is started
+* Has the ability to call a recovery script that redeploy backups before starting splunk service
+* Either take a human decision to switchover or automatically (but beware of above point on split brain situation) 
+They are a number of existing solutions that can help for this (like pacemaker/corosync). Choice to implement or not such a solution will also depend on operational constraints and existing skills on these technologies which are very environment dependent.
 
 # Difference between backup rsync and file rsync
-This feature rsync backup files but does NOT do a continuous rsync of files to remote host as doing things has lots of challenges which are already targeted by Splunk Search Head Cluster functionality. 
-For reference (see Splunk docs) , SHC need at least 3 nodes either in one site or in 3 sites to solve quorum/split brain issue in a automatic way. 
+This feature rsync backup files but does NOT do a continuous rsync of files to remote host as doing things has lots of challenges which are already what Splunk Search Head Cluster functionality provides. 
+For reference (see Splunk docs) , SHC need at least 3 nodes either in one site or in 3 sites to solve quorum/split brain issue in a automatic way. (see https://docs.splunk.com/Documentation/Splunk/latest/DistSearch/DeploymultisiteSHC )
 
 # Testing mode
 

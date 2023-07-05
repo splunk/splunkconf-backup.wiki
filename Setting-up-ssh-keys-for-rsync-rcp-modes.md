@@ -10,11 +10,15 @@ In that mode, you need to create a local key for splunk user on the host you are
 
 As the connection can be bidirectional between the 2 hosts in that mode (for the recovery process, you will probably want to reverse direction), it is expected to create keys on both sides. It is up to you to decide if the same key can be used on both side or not (as this is the same user on 2 hosts that are the same role for Splunk, this could make sense but purist approach will prefer creating different keys)
 
-# Creating private keys
+# Creating private keys and autorizing connections
 On host 1, under splunk user, use ssh-keygen
 you may want to generate a newer key if supported by your ssh version, see https://www.unixtutorial.org/how-to-generate-ed25519-ssh-key/ 
 in the .ssh directory , copy the pub key to host2 and add it to .ssh/authorized_keys 
 On host2, either reuse the same key or repeat key creation
+
+# Addition network restriction
+For additional security, as this key is only used between these hosts, you may add a from restriction before the key in authorized_keys (pending your ssh server support it, which should be the case in general)
+see syntax examples at https://unix.stackexchange.com/questions/353044/how-to-restrict-an-ssh-key-to-certain-ip-addresses 
 
 # SSH and permissions
 SSH is very tight on permissions. It will not trust keys if permissions are too open in particular

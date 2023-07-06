@@ -1,3 +1,6 @@
+![RCP schema](https://github.com/splunk/splunkconf-backup/blob/main/docs/splunkconf-backup-rcp.png)
+
+
 In this mode, local backups are copied via RCP (ie over SSH) to a remote host 
 For this to be enable you may want to : 
 - Set up ssh keys for passwordless connections

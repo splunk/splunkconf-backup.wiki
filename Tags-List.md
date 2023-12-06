@@ -27,7 +27,7 @@ tags are case sensitive
 Tags for controlling how os hostname and splunk hostnames are managed
 | Tag | Description | Status |
 | --- | --- | --- |
-| splunkhostmodeos| whether to set hostname at system level | set (default)  : we will change hostname (with the logic set via splunkhostmode) , vanilla or ami : let ami set it|
+| splunkhostmodeos| whether to set hostname at system level | set : we will change hostname (with the logic set via splunkhostmode) , vanilla, os or ami (default): let ami set it|
 | splunkhostmode | which method to adapt host on splunk side | instance (default)  : we set it from splunkinstancetype, prefix : we build a value with splunkinstancetype and os host, os : we let Splunk set it from os host name |
 
 Please note that when instance is recovering with a backup, backup values may override splunkhostmode tag 

@@ -24,6 +24,15 @@ tags are case sensitive
 | spunkmode | set this to uf to deploy a uf instead of a full instance| optional |
 | splunkacceptlicense | setting passed along to the Splunk initialisation script so Splunk software can start  (see Splunk license at https://www.splunk.com/en_us/legal/splunk-software-license-agreement-bah.html)| Required (yes|no) |
 
+Tags for controlling how os hostname and splunk hostnames are managed
+| Tag | Description | Status |
+| --- | --- | --- |
+| splunkhostmodeos| whether to set hostname at system level | set (default)  : we will change hostname (with the logic set via splunkhostmode) , vanilla or ami : let ami set it|
+| splunkhostmode | which method to adapt host on splunk side | instance (default)  : we set it from splunkinstancetype, prefix : we build a value with splunkinstancetype and os host, os : we let Splunk set it from os host name |
+
+Please note that when instance is recovering with a backup, backup values may override splunkhostmode tag 
+
+
 
 Tags to be used for lambda at ASG level (only needed if configured for lambda (AWS))
 | Tag | Description | Status |

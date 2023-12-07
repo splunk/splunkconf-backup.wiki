@@ -28,7 +28,7 @@ Tags for controlling how os hostname and splunk hostnames are managed
 | Tag | Description | Status |
 | --- | --- | --- |
 | splunkhostmodeos| whether to set hostname at system level | set : we will change hostname (with the logic set via splunkhostmode) , vanilla, os or ami (default): let ami set it|
-| splunkhostmode | which method to adapt host on splunk side | instance (default)  : we set it from splunkinstancetype, prefix : we build a value with splunkinstancetype and os host, os : we let Splunk set it from os host name |
+| splunkhostmode | which method to adapt host on splunk side | instance (default)  : we set it from splunkinstancetype, prefix : we build a value with splunkinstancetype and os host (this is for intermediate farm usage, so each instance has a common name for serverclass but still a different one to not conflict on backups. However this assume instance is stateless and can get it config back via DS), os : we let Splunk set it from os host name |
 
 Please note that when instance is recovering with a backup, backup values may override splunkhostmode tag 
 

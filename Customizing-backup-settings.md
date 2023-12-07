@@ -27,6 +27,7 @@ the following settings are configurable
 | REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS or for rcp mode) for traditional backups, s3/gcs uri otherwise|
 | REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote directory via scp, 4 = rsync over ssh for dr purpose between 2 splunk instances |
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
+| REMOTES3STORAGECLASS | STANDARD_IA | S3 Storage class to use when storing backup to S3 |
 | BACKUP | 1 | 0=disabled  1=backup etc
 | BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |
 | BACKUPSTATE | 1 | 0=disabled 1=backup state |

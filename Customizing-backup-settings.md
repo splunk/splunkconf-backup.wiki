@@ -30,6 +30,7 @@ the following settings are configurable
 | REMOTEOBJECTSTOREPREFIX | splunkconf-backup | only change this is the default prefix doesnt work for you |
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
 | REMOTES3STORAGECLASS | STANDARD_IA | S3 Storage class to use when storing backup to S3, see https://docs.aws.amazon.com/AmazonS3/latest/API/API_HeadObject.html for valid values and https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html for class descriptions |
+| AWSS3COPYMODE |  0 = auto (2 at the moment) |  1 = use aws s3 cp (no support for tags), 2 = use aws s3-apui copy-object (support tags) (advanced setting)|
 | BACKUP | 1 | 0=disabled  1=backup etc
 | BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |
 | BACKUPSTATE | 1 | 0=disabled 1=backup state |

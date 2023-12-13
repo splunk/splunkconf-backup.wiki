@@ -31,9 +31,9 @@ the following settings are configurable
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
 | REMOTES3STORAGECLASS | auto(STANDARD_IA) | S3 Storage class to use when storing backup to S3, see https://docs.aws.amazon.com/AmazonS3/latest/API/API_HeadObject.html for valid values and https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html for class descriptions |
 | REMOTES3STORAGECLASSHOURLY | auto(STANDARD) | |
-| REMOTES3STORAGECLASSDAILY | auto(STANDARD) | |
-| REMOTES3STORAGECLASSWEEKLY | auto(STANDARD) | |
-| REMOTES3STORAGECLASSMONTHLY | auto(STANDARD) | |
+| REMOTES3STORAGECLASSDAILY | auto(STANDARD_IA) | |
+| REMOTES3STORAGECLASSWEEKLY | auto(STANDARD_IA) | |
+| REMOTES3STORAGECLASSMONTHLY | auto(STANDARD_IA) | |
 | AWSS3COPYMODE |  0 = auto (1 at the moment) |  1 = use aws s3 cp (no support for tags but tag command is called in sequential mode), 2 = use aws s3-apui copy-object (support tags but will fail if iam not correctly set) (advanced setting)|
 | BACKUP | 1 | 0=disabled  1=backup etc
 | BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |

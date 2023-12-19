@@ -5,6 +5,7 @@
   - [[Local-backups]]
   - [[Customizing-backup-settings]]
   - [[Externalizing-backups]]
+  - [[splunkconf‐backup-cost-optimisation-with-tag-and-frequency]]
   - [[Remote-Mounted-FS]]
   - [[Setting-up-ssh-keys-for-rsync-rcp-modes ]]
   - [[Remote-backup-via-RCP-on-remote-directory ]]

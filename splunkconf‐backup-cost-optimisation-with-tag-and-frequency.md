@@ -48,3 +48,17 @@ This is 2880 STD PUT per month and 144 IA PUT per month
 | SH | 163.94 | 224.05 |
 | DS | 1.45 | 1.99 |
 | Total | 184.63 | 252.33 |
+
+## Estimated price
+
+region : eu-west-1
+public price
+
+| Category | Cost per month ($) |
+| -------- | -------- |
+| STD | 4.25 |
+| IA | 3.15 |
+| Total | 7.40 |
+
+[Cost link](https://calculator.aws/#/estimate?id=231cd4a701343bb8d1dbcb9a3df9f7eeabfdd2b8)
+

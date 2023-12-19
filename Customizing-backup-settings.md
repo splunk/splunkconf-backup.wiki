@@ -33,7 +33,8 @@ the following settings are configurable
 | REMOTES3STORAGECLASSHOURLY | auto(STANDARD) | |
 | REMOTES3STORAGECLASSDAILY | auto(STANDARD_IA) | |
 | REMOTES3STORAGECLASSWEEKLY | auto(STANDARD_IA) | |
-| REMOTES3STORAGECLASSMONTHLY | auto(STANDARD_IA) | |
+| REMOTES3STORAGECLASSMONTHLY | auto(STANDARD_IA) | | 
+| REMOTEOBJECTSTORETAGS3 | 1 | by default we will tag objects send to s3, set this to 0 to disable it |
 | AWSS3COPYMODE |  0 = auto (1 at the moment) |  1 = use aws s3 cp (no support for tags but tag command is called in sequential mode), 2 = use aws s3-apui copy-object (support tags but will fail if iam not correctly set) (advanced setting)|
 | BACKUP | 1 | 0=disabled  1=backup etc
 | BACKUPKV | 1 | 0=disabled 1=backup kvstore (will autodisable if no kvstore) |

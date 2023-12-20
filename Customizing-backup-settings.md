@@ -57,3 +57,4 @@ the following settings are configurable
 | RSYNCREMOTEUSER | splunk | target user for rsync over ssh | 
 | RSYNCREMOTEDELETE | 2 | 0 = do nothing, 1 = remote delete via rsync , 2 = leverage remote splunkconf-backup-purge |
 | RSYNCDISABLEREMOTE | 1 | 0 = do nothing, 1 = ask remote splunk to stop (to avoid collision) |
+| RSYNCAUTORESTORE | 1 | 0=disabled, 1 = enabled, use autorestore via rsync over ssh |

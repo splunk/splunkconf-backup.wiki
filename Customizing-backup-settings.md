@@ -29,6 +29,7 @@ the following settings are configurable
 | REMOTEOBJECTSTOREBUCKET | auto | bucket name , you dont need to set this unless doing backup to object store on prem. It is better to use tag on instance metadata so the app config is the same between different env |
 | REMOTEOBJECTSTOREPREFIX | splunkconf-backup | only change this is the default prefix doesnt work for you |
 | REMOTETYPE | 0 | 0=auto, 1=date versioned backup (nas choice) , 2=only one backup file with instance name (need versioned FS), 3= sane as 2 without instance name |
+| REMOTES3ENDPOINTURL | auto |for on prem s3, specify the endpoint url as http(s)://mys3endpoint. When set, this will add  --endpoint-url $REMOTES3ENDPOINTURL to aws commands |
 | REMOTES3STORAGECLASS | auto(STANDARD_IA) | S3 Storage class to use when storing backup to S3, see https://docs.aws.amazon.com/AmazonS3/latest/API/API_HeadObject.html for valid values and https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html for class descriptions |
 | REMOTES3STORAGECLASSHOURLY | auto(STANDARD) | |
 | REMOTES3STORAGECLASSDAILY | auto(STANDARD_IA) | |

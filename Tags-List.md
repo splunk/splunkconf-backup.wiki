@@ -96,7 +96,11 @@ Advanced, options to splunkconf-init , only set if you know what you do or for d
 | splunkuser | name of splunk user to use (non priviledge one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
 | splunkgroup | name of splunk group to use (non priviledge one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
 
+Advanced settings (for automating tests in AWS, the settings are usually set via conf file on prem)
 
+| Tag | Description | Status |
+| --- | --- | --- |
+| splunks3endpointurl | custom url for s3 endoint url (http(s)://xxxxx) | Optional (default=auto)| 
 
 In dev, partially implemented 
 

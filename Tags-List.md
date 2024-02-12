@@ -104,7 +104,7 @@ Advanced settings (for automating tests in AWS, the settings are usually set via
 | splunkrsyncmode | if 1 then try to work in rsync over ssh mode | Optional |
 | splunkrsynclist | short dns name list (should be the 2 hosts that are declared via dns tags (space separated), this is not the instanceType as this one is the same on both hosts) | required if splunkrsyncmode set |
 | splunkrsyncdnsshort | own instance dns short (should be one of the 2 above) | required if splunkrsyncmode set |
-| splunkrsyncautorestore | set to 1 to enable autorestore | optional (default=0 ie disabled) |
+| splunkrsyncautorestore | set to 1 to enable autorestore | optional (default=1 ie enabled) |
 
 In dev, partially implemented 
 

@@ -3,7 +3,7 @@
 recovery script leverage tags which are either statically configured in terraform configuration files (.tf) or via variables
 Please be aware not all these tags are currently defined via terraform variables and defined in instance template.
 If you need and understand tag usage and context, you may customize your instances tags with more tags
-Some of these tags are also mentionned elsewhere in wiki. In that case please refer to the specific page (example for disconnected mode customizing splunktargetbinary,....)
+Some of these tags are also mentioned elsewhere in wiki. In that case please refer to the specific page (example for disconnected mode customizing splunktargetbinary,....)
  
 
 
@@ -72,7 +72,7 @@ GCP specific
 | numericprojectid | GCP numeric project id | set by GCP|
 | projectid | GCP project id | set by GCP|
 
-for dev purpose or if you understand the shortcomings , you can disable autonatic os update (stability and security fixes) as it speed up instance start (avoiding a reboot)
+for dev purpose or if you understand the shortcomings , you can disable automatic os update (stability and security fixes) as it speed up instance start (avoiding a reboot)
 | Tag | Description | Status |
 | --- | --- | --- |
 | splunkosupdatemode | default="updateandreboot" , other valid value is "disabled" | optional |
@@ -94,13 +94,13 @@ Advanced, options to splunkconf-init , only set if you know what you do or for d
 | splunksystemdpolkit | 1=deploy inline packaged splunkconf-init version, 2=generate via boot-start (8.1 + required), 3=do not manage (will probably not work correctly as splunk restart will not work from splunk unless deployed via opther method (if using systemd) | optional , default to 1. 2 may break especially on multids case|
 | splunkdisablewlm | 0=try to deploy if possible (systemd, version is the one inline at the moment)) 1=disabled | optional , default to 0 (enabled)|
 | splunkuser | name of splunk user to use (non priviledge one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
-| splunkgroup | name of splunk group to use (non priviledge one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
+| splunkgroup | name of splunk group to use (non privileged one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
 
 Advanced settings (for automating tests in AWS, the settings are usually set via conf file on prem)
 
 | Tag | Description | Status |
 | --- | --- | --- |
-| splunks3endpointurl | custom url for s3 endoint url (http(s)://xxxxx) | Optional (default=auto)| 
+| splunks3endpointurl | custom url for s3 endpoint url (http(s)://xxxxx) | Optional (default=auto)| 
 
 In dev, partially implemented 
 

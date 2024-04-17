@@ -6,7 +6,7 @@ On the running instance, backups are rsynced to remote hosts backups directories
 ![rsync over SSH schema](https://github.com/splunk/splunkconf-backup/blob/main/docs/splunkconf-backup-rsync.png)
 
 # Requirements
-- splunkconf-backup app version 1.6 minimal
+- splunkconf-backup app version 1.6 minimal (1.8+ to get autobackup at start and autorestore)
 - SSH keys set up between 2 hosts
 - Splunk deployed with identical versions on both hosts
 - disk space for backups on both hosts with extended retention (please tune up splunkconf-backup max disk space setting accordingly) 

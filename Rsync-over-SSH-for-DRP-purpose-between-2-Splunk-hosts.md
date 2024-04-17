@@ -19,6 +19,7 @@ In case of first host failure, you need to :
 Version <1.8 or autorestore disabled : 
 - restore latest splunkconf-etc and state backups
 - copy/rename latest kvdump with the -toberestored extension (see wiki page)
+
 Starting with 1.8, backup are automatically restored after being rsynced so the second instance is ready to start (kvdump will be injected at first start automatically)
 All versions 
 - start Splunk on secondary host

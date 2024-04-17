@@ -15,14 +15,20 @@ On the running instance, backups are rsynced to remote hosts backups directories
 
 # Handover/Recovery
 
+Note : For manual failover, please stop splunk service on active host before activating failover host (even if the second host will check and try stop the other instance to avoid a conflict, this should be considered a fallback mechanism)
+
+
 In case of first host failure, you need to :
 Version <1.8 or autorestore disabled : 
 - restore latest splunkconf-etc and state backups
 - copy/rename latest kvdump with the -toberestored extension (see wiki page)
 
 Starting with 1.8, backup are automatically restored after being rsynced so the second instance is ready to start (kvdump will be injected at first start automatically)
-All versions 
+
+For all versions 
 - start Splunk on secondary host
+
+
 
 # Recovery and Split Brain situation
 In case you loose first node (for example by electrical power), you may have both nodes start at the same time , creating a conflict (as they are the same Splunk) 

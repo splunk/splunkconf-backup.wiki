@@ -12,7 +12,7 @@ Some of these tags are also mentioned elsewhere in wiki. In that case please ref
 tags are case sensitive
 
 Tags correspondance with backup configuration settings (optional, app works with default settings in most case)
-Tags values here will override value from configuration file
+Tags values here will override value from configuration file (see [[ Customizing-backup-settings ]] )
 | Tag | Matching configuration setting | 
 | --- | --- | 
 | splunklocalbackupretentiondays | LOCALBACKUPRETENTIONDAYS | 

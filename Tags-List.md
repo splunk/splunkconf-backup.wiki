@@ -16,11 +16,11 @@ Tags values here will override value from configuration file (see [[ Customizing
 | Tag | Matching configuration setting | 
 | --- | --- | 
 | splunklocalbackupretentiondays | LOCALBACKUPRETENTIONDAYS | 
-| splunklocalbackupkvretentiondays | |
-| splunklocalbackupscriptsretentiondays ||
-| splunklocalbackupstateretentiondays ||
-| splunklocalbackupdir ||
-| splunklocalmaxsize ||
+| splunklocalbackupkvretentiondays | LOCALBACKUPKVRETENTIONDAYS |
+| splunklocalbackupscriptsretentiondays | LOCALBACKUPSCRIPTSRETENTIONDAYS |
+| splunklocalbackupstateretentiondays | LOCALBACKUPSTATERETENTIONDAYS |
+| splunklocalbackupdir | LOCALBACKUPDIR |
+| splunklocalmaxsize | LOCALMAXSIZE |
 
 
 

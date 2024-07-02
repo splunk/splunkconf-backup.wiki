@@ -15,13 +15,21 @@ Tags correspondance with backup configuration settings (optional, app works with
 Tags values here will override value from configuration file (see [[ Customizing-backup-settings ]] )
 | Tag | Matching configuration setting | 
 | --- | --- | 
+| splunkbackup | BACKUP |
+| splunkbackupkv | BACKUPKV |
+| splunkbackupstate | BACKUPSTATE |
+| splunkbackupscripts | BACKUPSCRIPTS (this is autodisabled if not used) |
 | splunklocalbackupretentiondays | LOCALBACKUPRETENTIONDAYS | 
 | splunklocalbackupkvretentiondays | LOCALBACKUPKVRETENTIONDAYS |
 | splunklocalbackupscriptsretentiondays | LOCALBACKUPSCRIPTSRETENTIONDAYS |
 | splunklocalbackupstateretentiondays | LOCALBACKUPSTATERETENTIONDAYS |
 | splunklocalbackupdir | LOCALBACKUPDIR |
 | splunklocalmaxsize | LOCALMAXSIZE |
+| splunklocalmaxsizeauto | LOCALMAXSIZEAUTO |
+| splunkminfreespace | MINFREESPACE |
+| splunkdoremotebackup | DOREMOTEBACKUP |
 
+Note : there are a few more settings via configuration file that may not make sense by tags. If you think there would be a need to add them here (and they are not present in the following sections on this page), please ask
 
 
 

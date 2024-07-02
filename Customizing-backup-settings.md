@@ -21,6 +21,7 @@ the following settings are configurable
 | setting | default | possible values |
 | ------------- | ------------- | ------------- |
 | BACKUPTYPE |  1 | 1=targeted etc (highly recommended) 2= full etc (much bigger)|
+| DEBUG |  0 | 0 =disabled, 1 = log in debug mode (very verbose)|
 | LOCALTYPE |  1 | 1=date versioned backup (highly recommended for local backups) 2= only one with instance name in it 3=one one without instance name |
 | LOCALBACKUPDIR  |  ${SPLUNK_HOME}/var/backups |  splunk user should have read/write access to this directory|
 | DOREMOTEBACKUP | 1 | 0 = disabled , 1 = enabled if possible either by autodetecting configuration or because configured for|
@@ -46,7 +47,8 @@ the following settings are configurable
 | LOCALBACKUPKVRETENTIONDAYS | 20 | same for kvstore/kvdump |
 | LOCALBACKUPSTATERETENTIONDAYS | 7 | same for state |
 | LOCALBACKUPSCRIPTSRETENTIONDAYS | 100 | same for scripts |
-| LOCALMAXSIZE | 7200000000 | This is 7.2G , please increase if you get space and depending on backup space |
+| LOCALMAXSIZE | 7200000000 | This is 7.2G , please increase if you get space and depending on backup space, you can use special value auto to let app automatically set it |
+| LOCALMAXSIZEDEFAULT | 7200000000 | This value can be used as reference when LOCALMAXSIZE set to auto (from version 1.9)  |
 | REMOTEBACKUPRETENTIONDAYS | 180 | remote setting for etc purge (only for remote mounted backups)  |
 | REMOTEBACKUPKVRETENTIONDAYS | 60 | same for kvstore |  
 | REMOTEBACKUPSTATERETENTIONDAYS | 7 | same for state |

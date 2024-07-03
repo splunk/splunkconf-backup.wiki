@@ -16,7 +16,7 @@ ie use key=value
 
 # Format specificity (version >= 1.9)
 
-Configuration loading has been changed so spaces are now supported. You should now also set things under [settings] stanza even this is not yet enforced. Configuration files from older versions can be used without modifications at this time. 
+Configuration loading has been changed to parse configuration file which include support for spaces around = . You should now also set things under [settings] stanza even this is not yet enforced. Configuration files from older versions can be used without modifications at this time. 
 
 # Settings
 

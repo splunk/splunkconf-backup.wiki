@@ -8,11 +8,15 @@ App can be distributed via Deployment Server as it is DS compatible.
 
 Please note this is also possible to overwrite a setting by creating _splunkconf-backup.conf_ file in system/local directory but this is not considered a good practise in general
 
-# Format specificity
+# Format specificity (version < 1.9)
 
-As the configuration files are to be imported directly within backup scripts, they dont include a usual [settings] stanza as this would break shell script (or would require additional logic to parse file)
+As the configuration files are to be imported directly within backup scripts, they don't include a usual [settings] stanza as this would break shell script (or would require additional logic to parse file)
 Du to shell constraint do NOT add spaces around =
 ie use key=value
+
+# Format specificity (version >= 1.9)
+
+Configuration loading has been changed so spaces are now supported. You should now also set things under [settings] stanza even this is not yet enforced. Configuration files from older versions can be used without modifications at this time. 
 
 # Settings
 

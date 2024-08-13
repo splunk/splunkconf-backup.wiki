@@ -9,9 +9,10 @@ On the running instance, backups are rsynced to remote hosts backups directories
 - splunkconf-backup app version 1.6 minimal (1.8+ to get autobackup at start and autorestore)
 - SSH keys set up between 2 hosts
 - Splunk deployed with identical versions on both hosts
+- systemd configuration set (via policykit) so splunk user can start/stop its own service from splunk user (used to reduce risk of 2 active instances, the active instance try to stop the remote one just in case)
 - disk space for backups on both hosts with extended retention (please tune up splunkconf-backup max disk space setting accordingly) 
 - same flows opening 
-- external ability to switch over to the backup host (for exampel by updating DNS or by using a LB if applicable) 
+- external ability to switch over to the backup host (for example by updating DNS or by using a LB if applicable) 
 
 # Handover/Recovery
 

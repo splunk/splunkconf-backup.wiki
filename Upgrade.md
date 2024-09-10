@@ -15,7 +15,7 @@ You should follow usual Splunk upgrade recommendations from documentation as thi
 
 # Changing version from command line
 Note : for this to work you need to change IAM permissions (not by default)
-As root , cd /usr/local/bin then run splunkconf-settargetbinary.sh xxxx.rpm   where xxx.rpm is the version you want to target
+As root , cd /usr/local/bin then run [splunkconf-upgrade-local-setsplunktargetbinary.sh](https://github.com/splunk/splunkconf-backup/blob/main/src/splunkconf-upgrade-local-setsplunktargetbinary.sh) xxxx.rpm   where xxx.rpm is the version you want to target
 This is not changing the version in template which should be changed via Terraform or AWS console (depending on the chosen method to deploy)
 
 

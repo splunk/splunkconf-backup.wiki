@@ -12,6 +12,13 @@ recovery files have been updated
 At the previous steps, updated files were pushed to bucket (mainly in install bucket under install prefix)
 You should follow usual Splunk upgrade recommendations from documentation as this step just update the software but doesnt have any logic between instances nor any application check.
 
+
+# Changing version from command line
+Note : for this to work you need to change IAM permissions (not by default)
+As root , cd /usr/local/bin then run splunkconf-settargetbinary.sh xxxx.rpm   where xxx.rpm is the version you want to target
+This is not changing the version in template which should be changed via Terraform or AWS console (depending on the chosen method to deploy)
+
+
 # Prechecks
 
 as root, run /usr/local/bin/splunkconf-upgrade-local-precheck.sh

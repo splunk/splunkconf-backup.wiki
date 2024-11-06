@@ -65,3 +65,6 @@ the following settings are configurable
 | RSYNCREMOTEDELETE | 2 | 0 = do nothing, 1 = remote delete via rsync , 2 = leverage remote splunkconf-backup-purge |
 | RSYNCDISABLEREMOTE | 1 | 0 = do nothing, 1 = ask remote splunk to stop (to avoid collision) |
 | RSYNCAUTORESTORE | 1 | 0=disabled, 1 = enabled, use autorestore via rsync over ssh |
+| KVSTOREREADYINIT | 100 | number of 10s loop to wait for KVSTORE to be in ready state before launching a backup (or restore)|
+| KVSTOREREADYBACKUP | 100 | number of 10s loop to wait for KVDUMP to finish (protect for infinite wait situation but increase if your kvdump take longer so the remote kvdump backup can work|
+| KVSTOREPOINTINTIMEMODE | 0 | 0=auto (default, currently legacy mode), 1=use legacy mode, 2=use point in time method |

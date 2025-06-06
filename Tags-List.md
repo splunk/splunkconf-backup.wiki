@@ -119,6 +119,14 @@ Advanced, options to splunkconf-init , only set if you know what you do or for d
 | splunkuser | name of splunk user to use (non priviledge one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
 | splunkgroup | name of splunk group to use (non privileged one) | optional , default to splunk (partial support in splunkconf-cloud-receovery at the moment) |
 
+Additional settings for running external install script after installaion
+
+| Tag | Description | Status |
+| --- | --- | --- |
+| splunkpostextrasyncdir | S3 path to sync back| |
+| splunkpostextracommand | command from this synced dir to run at installation end (after Splunk is deployed and started)|
+
+
 Advanced settings (for automating tests in AWS, the settings are usually set via conf file on prem)
 
 | Tag | Description | Status |

@@ -28,6 +28,7 @@ the following settings are configurable
 | DEBUG |  0 | 0 =disabled, 1 = log in debug mode (very verbose)|
 | LOCALTYPE |  1 | 1=date versioned backup (highly recommended for local backups) 2= only one with instance name in it 3=one one without instance name |
 | LOCALBACKUPDIR  |  ${SPLUNK_HOME}/var/backups |  splunk user should have read/write access to this directory|
+| HOSTSEXCLUDELIST | "testhost1,testhost2" | comma separated list of host where you want to disable backups completely , do not add spaces|
 | DOREMOTEBACKUP | 1 | 0 = disabled , 1 = enabled if possible either by autodetecting configuration or because configured for|
 | REMOTEBACKUPDIR | either automatic discover by tags in AWS/GCP context or to be configured | directory (usually remote via NFS or for rcp mode) for traditional backups, s3/gcs uri otherwise|
 | REMOTETECHNO | 2 | 1 = nas (use cp), 2 = S3/GCS (use aws s3 cp or GCS equivalent), 3= remote directory via scp, 4 = rsync over ssh for dr purpose between 2 splunk instances |

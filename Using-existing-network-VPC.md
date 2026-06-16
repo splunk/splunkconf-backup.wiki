@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 # Context
 
 in order to have this terraform be self-usable, it include a simple topology, which is useful for easyly building test environments.

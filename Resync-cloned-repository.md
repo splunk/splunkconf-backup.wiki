@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 to resync your cloned repository after main repository was updated
 
 * go into your cloned repository, make sure you reload page if necessary

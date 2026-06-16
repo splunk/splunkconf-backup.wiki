@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 # Introduction 
 
 Using terraform cloud in VCS as explained in [[ Configure-Terraform-cloud-in-VCS-mode ]] allow to run without having to deploy terraform locally. However, some users may prefer to manually clone the content and run terraform from there. 

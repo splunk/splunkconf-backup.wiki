@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 # Introduction
 In this mode, you have 2 running Linux instances with Splunk deployed
 Only one instance is started from a Splunk point of view

@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 ![RCP schema](https://github.com/splunk/splunkconf-backup/blob/main/docs/splunkconf-backup-rcp.png)
 
 

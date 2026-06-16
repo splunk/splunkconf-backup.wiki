@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 # Context
 
 This is a reminder on a possible way to create keys between 2 hosts. There is lots of possible options on how to tune this (like which kind of keys to use, which are outside the scope of this page)

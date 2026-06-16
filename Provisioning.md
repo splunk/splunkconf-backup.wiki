@@ -1,3 +1,8 @@
+> **Note**: 📢 **This Wiki has moved!** The documentation for `splunkconf-backup` is now hosted at: **[https://splunk.github.io/splunkconf-backup/](https://splunk.github.io/splunkconf-backup/)**. This wiki page is no longer being updated.
+
+---
+
+
 # Introduction
 
 while doing backup and recovery restore instance to last state and terraform create all the glue to have recovery work, provisioning initialize the instance for either first usage, backup reuse for upgrade testing in another env or continous provisioning with CI/CD integration. Manual provisioning is also possible with multiple variations.
